@@ -1,0 +1,65 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [require("daisyui")],
+  daisyui: {
+    themes: [
+      {
+        light: {
+          "primary": "#10b981",
+          "primary-focus": "#059669",
+          "primary-content": "#ffffff",
+          "secondary": "#22c55e",
+          "secondary-focus": "#16a34a",
+          "secondary-content": "#ffffff",
+          "accent": "#37cdbe",
+          "accent-focus": "#2aa79b",
+          "accent-content": "#ffffff",
+          "neutral": "#3d4451",
+          "neutral-focus": "#2a2e37",
+          "neutral-content": "#ffffff",
+          "base-100": "#ffffff",
+          "base-200": "#f9fafb",
+          "base-300": "#f3f4f6",
+          "base-content": "#1f2937",
+          "info": "#2094f3",
+          "success": "#10b981",
+          "warning": "#f59e0b",
+          "error": "#ef4444",
+        },
+      },
+      {
+        dark: {
+          "primary": "#10b981",
+          "primary-focus": "#059669",
+          "primary-content": "#ffffff",
+          "secondary": "#22c55e",
+          "secondary-focus": "#16a34a",
+          "secondary-content": "#ffffff",
+          "accent": "#37cdbe",
+          "accent-focus": "#2aa79b",
+          "accent-content": "#ffffff",
+          "neutral": "#191d24",
+          "neutral-focus": "#2a2e37",
+          "neutral-content": "#b2bcc7",
+          "base-100": "#2a2e37",
+          "base-200": "#16181d",
+          "base-300": "#1f2937",
+          "base-content": "#b2bcc7",
+          "info": "#2094f3",
+          "success": "#10b981",
+          "warning": "#f59e0b",
+          "error": "#ef4444",
+        },
+      },
+      "cupcake",
+    ],
+  },
+}
+
